@@ -1,6 +1,6 @@
 # MatchVision – Privacy Policy
 
-**Last updated: August 7, 2026**
+**Last updated: December 18, 2026**
 
 ## Overview
 
@@ -26,7 +26,11 @@ Your audio settings — background music and sound effects — are stored locall
 
 ### 3. Purchases
 
-In-app purchases are processed entirely by Apple through the App Store. The App receives only the anonymous transaction records needed to unlock what you bought. **We never see or store your name, payment details, or Apple Account credentials.**
+In-app purchases are processed entirely by Apple through the App Store. The App receives only the anonymous transaction records needed to unlock what you bought. To recognise players who had MatchVision before the Iron world went on sale, it also reads the App Store's record of when your Apple Account first downloaded the App; that check happens on your device, and the date is not sent anywhere. **We never see or store your name, payment details, or Apple Account credentials.**
+
+### 4. Game Center Leaderboards
+
+MatchVision has Game Center leaderboards: "All Worlds" and one for each world (Iron to Legend). When you are signed in to Game Center, the App sends your scores (10, 7 or 5 points per solved level, by stars; your total, and each world's total) to Apple's Game Center, which shows them with your Game Center nickname to other players and your friends. Game Center is Apple's service and is covered by Apple's privacy policy. We do not receive your Game Center identity or your scores. You can sign out of Game Center, or hide your profile, in your device's Settings.
 
 ---
 
@@ -35,7 +39,7 @@ In-app purchases are processed entirely by Apple through the App Store. The App 
 - We do **not** collect your name, email address, or any other personal information.
 - We do **not** use third-party analytics, advertising SDKs, or tracking technologies.
 - We do **not** track you across apps or websites owned by other companies.
-- We do **not** share any data with third parties.
+- We do **not** share any data with third parties (your leaderboard scores go to Apple's Game Center only while you are signed in to it).
 - We do **not** collect location data.
 - We do **not** access your camera, microphone, photos, or contacts.
 - We do **not** display advertisements of any kind.
@@ -61,7 +65,18 @@ If you tap **Settings → Feedback → Send Feedback**, the App opens your syste
 
 All game data is stored locally on your device and, if iCloud is enabled, synced through Apple's secure iCloud infrastructure into your private database. We do not operate any external servers and do not have direct access to your data.
 
-You can delete all locally stored progress at any time from **Settings → Reset All Progress**. This clears level completions, best move counts, scores, and unlocked solutions, and returns your solution credit balance to the starting single credit — it does not revoke worlds you have purchased, which remain restorable from your Apple Account at any time. Deleting the App removes all local data; removing MatchVision's data from iCloud is done through your device's iCloud settings.
+---
+
+## Data Retention and Deletion
+
+We retain nothing, because we receive nothing. Your game data is held on your own device and in your own private iCloud database for as long as you keep the App installed, and it is deleted entirely under your control:
+
+- **Reset your progress** — **Settings → Reset All Progress** clears level completions, best move counts, and scores. Purchased worlds, solution credits, and unlocked solutions are deliberately kept, since those were paid for.
+- **Delete everything on the device** — deleting the App removes all of its local data.
+- **Remove your leaderboard scores** — through Apple (Settings › Game Center), or by signing out of Game Center.
+- **Delete the iCloud copy** — the synced copy is removed from your Apple Account through your device's iCloud settings, under the App's storage entry.
+
+Because we never collect or receive personal data, there is no account to close, no consent to revoke, and no deletion request to send us — there is nothing held on our side to delete. If you have a question about any of this, write to us at the address below and we will answer it.
 
 ---
 
@@ -69,8 +84,8 @@ You can delete all locally stored progress at any time from **Settings → Reset
 
 MatchVision offers optional one-time purchases:
 
-- **World unlocks** — unlock all levels in a paid world (the Iron world is free in full, and level 1 of every other world is free to try).
-- **All-worlds bundle** — unlock every paid world at once.
+- **World unlocks** — unlock the rest of a world (the first 10 levels of the Iron world, and level 1 of every other world, are free to try).
+- **All-worlds bundle** — unlock every world at once.
 - **Solution credit packs** — consumable credits that reveal a level's solution.
 
 There are no subscriptions and no recurring charges. All purchases are handled by Apple; restore them at any time from **Settings → Restore Purchases**.
@@ -99,6 +114,7 @@ The App uses the following Apple-provided frameworks, each governed by Apple's o
 |---|---|
 | iCloud / CloudKit | Sync game progress across your devices |
 | StoreKit | Process in-app purchases |
+| Game Center | Leaderboards (your scores, shown with your Game Center nickname) |
 
 MatchVision includes no third-party SDKs whatsoever. For more information, please refer to [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 
