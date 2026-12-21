@@ -41,7 +41,7 @@ A: Every puzzle has an optimal number of moves. Solve it in the optimal count or
 A: You earn 10 points for each unique level you complete, for a maximum of 10,000 points across all 1,000 levels. Replaying a level you've already solved doesn't add points again.
 
 **Q: How do the worlds work?**
-A: MatchVision has 10 worlds — from Iron to Legend — each with 100 puzzle levels. The Iron world is completely free, all 100 levels. For every other world, level 1 is free to try, and the remaining 99 levels are unlocked with a one-time purchase — either that single world, or every paid world at once with the all-worlds bundle.
+A: MatchVision has 10 worlds — from Iron to Legend — each with 100 puzzle levels. The first 10 levels of the Iron world can be played without buying anything, and so can level 1 of every other world. The remaining levels of each world are unlocked with a one-time purchase — either that single world, or every paid world at once with the all-worlds bundle.
 
 **Q: Do I have to finish one world before starting another?**
 A: No. Progression runs *within* a world: level 1 of every world is always open, and each later level unlocks when you solve the one before it in that same world. Buying a world makes it immediately playable regardless of how far you've come elsewhere.
