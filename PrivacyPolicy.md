@@ -1,6 +1,6 @@
 # MatchVision – Privacy Policy
 
-**Last updated: December 18, 2026**
+**Last updated: December 24, 2026**
 
 ## Overview
 
@@ -65,6 +65,8 @@ If you tap **Settings → Feedback → Send Feedback**, the App opens your syste
 
 All game data is stored locally on your device and, if iCloud is enabled, synced through Apple's secure iCloud infrastructure into your private database. We do not operate any external servers and do not have direct access to your data.
 
+**Review prompt.** After several levels won in a row, the App may ask Apple to show its own review prompt. What you enter there goes to Apple and is shown publicly there, under its rules; the App never sees it. To choose the moment, the App keeps on your device only: the number of levels you have won in a row and the level you are playing, on how many days you have played and the last of them, and which version last asked for a review and when.
+
 ---
 
 ## Data Retention and Deletion
@@ -92,6 +94,18 @@ There are no subscriptions and no recurring charges. All purchases are handled b
 
 ---
 
+## Your Age Range (iPhone and iPad)
+
+Some places have a law that makes app stores tell apps a user's age range (California, from January 1, 2027). When it starts on iPhone or iPad, the App asks iOS whether such a law applies to you. Where none does, the App asks nothing more.
+
+- **What the App receives:** where a law applies, the App asks for your age range through Apple's Declared Age Range service. Depending on your Apple Account, iOS may first ask you, or a parent in your Family Sharing group, whether to share it. The App receives a range (such as under 13, 13 to 15, 16 to 17, or 18 and over), never your date of birth or your exact age.
+- **How it is used:** for a player under 13, the leaderboards are off and the App never asks for a review. For everyone else, and when no range is shared, nothing changes.
+- **How long it is kept:** only in the App's memory, until it closes. It is never saved, never sent to us or to anyone else, and never used for advertising or statistics.
+
+Apple handles your age information under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
+
+---
+
 ## Children's Privacy
 
 MatchVision is designed to be safe for players of all ages, including young children. The App:
@@ -103,6 +117,8 @@ MatchVision is designed to be safe for players of all ages, including young chil
 - Does contain optional in-app purchases, which are protected by the standard iOS parental controls and Ask to Buy. Purchase screens are presented by Apple's own StoreKit interface.
 
 We comply with the Children's Online Privacy Protection Act (COPPA) and applicable international children's privacy regulations. The App is rated 4+ on the App Store.
+
+Where iOS tells the App that a player is under 13, the leaderboards and the review prompt are off (see "Your Age Range").
 
 ---
 
